@@ -1,1 +1,1 @@
-# Welcome to my web projects!
+# Welcome to my web projects.
